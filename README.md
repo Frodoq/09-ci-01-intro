@@ -2,6 +2,7 @@
 <img width="957" height="476" alt="image" src="https://github.com/user-attachments/assets/1bcdad5b-777c-446e-a937-d8d83f007fe9" />
 
 Создал БД postgreSQL
+
 <img width="562" height="159" alt="image" src="https://github.com/user-attachments/assets/f8f863bb-9fde-4bc3-ae03-c189d15b1576" />
 <img width="843" height="684" alt="image" src="https://github.com/user-attachments/assets/4bb4a54c-ba6b-4b08-a578-057d6b4bef74" />
 
